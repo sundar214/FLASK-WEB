@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/HOME.css') }}">
+
+    <!-- JS -->
+    <script src="{{ url_for('static', filename='js/HOME.js') }}"></script>
+</head>
+
+<body>
+<header class="header">
+    <div class="logo">
+        <img src="{{ url_for('static', filename='images/img1.png') }}" alt="iTech Logo">
+    </div>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="{{ url_for('index') }}" class="active">Home</a></li>
+            <li><a href="{{ url_for('aboutus') }}">About Us</a></li>
+            <li><a href="{{ url_for('training') }}">Training</a></li>
+            <li><a href="{{ url_for('certification') }}">Certification</a></li>
+            <li><a href="{{ url_for('alliances') }}">Alliances</a></li>
+            <li><a href="{{ url_for('career') }}">Career</a></li>
+            <li><a href="{{ url_for('contact') }}">Contact Us</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="slideshow-container">
+    <div class="slide slide1 active"></div>
+    <div class="slide slide2"></div>
+    <div class="slide slide3"></div>
+    <div class="slide slide4"></div>
+    <div class="slide slide5"></div>
+</div>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Empowering Skills. Building Careers.</h1>
+        <p>Top-rated training & certification programs trusted by thousands of students globally.</p>
+        <a class="hero-btn" href="{{ url_for('training') }}">Explore Training</a>
+    </div>
+</section>
+
+<section class="highlights">
+    <div class="highlight-card">
+        <h2>Training</h2>
+        <p>Premium training programs in Networking, Cybersecurity, Programming, Cloud and more.</p>
+    </div>
+
+    <div class="highlight-card">
+        <h2>Certification</h2>
+        <p>Get certified in Cisco, Oracle, Microsoft, EC-Council, CompTIA and more.</p>
+    </div>
+
+    <div class="highlight-card">
+        <h2>Alliances</h2>
+        <p>Authorized Pearson VUE Testing Center with strong industry alliances.</p>
+    </div>
+</section>
+
+<section class="cta-banner">
+    <div>
+        <h1>GET CERTIFIED</h1>
+    </div>
+    <div>
+        <h1>GET HIRED</h1>
+    </div>
+</section>
+
+<section class="certifications">
+    <h1>Certification Trainings</h1>
+
+    <div class="cert-grid">
+        <img src="{{ url_for('static', filename='images/cert1.png') }}" alt="CEH Certification">
+        <img src="{{ url_for('static', filename='images/cert2.jpg') }}" alt="RHCE Certification">
+        <img src="{{ url_for('static', filename='images/cert3.svg') }}" alt="CCNA Security">
+        <img src="{{ url_for('static', filename='images/cert4.png') }}" alt="CCNP Routing and Switching">
+        <img src="{{ url_for('static', filename='images/cert5.jpg') }}" alt="MCSA Certification">
+        <img src="{{ url_for('static', filename='images/cert6.jpg') }}" alt="MCSE Cloud Platform">
+        <img src="{{ url_for('static', filename='images/cert7.jpg') }}" alt="CompTIA Certification">
+        <img src="{{ url_for('static', filename='images/cert8.png') }}" alt="OCPJP Java SE8">
+        <img src="{{ url_for('static', filename='images/cert9.png') }}" alt="OCA/OCP DBA">
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-grid">
+        <div class="footer-item">
+            <h1>iTech Academy</h1>
+            <p>
+                #28, 2nd Floor Nisa Complex,<br>
+                Tiruchedur Road, Murugankuruchi, Palai<br>
+                Opp: City Union Bank, Tirunelveli – 627002<br>
+                Tamil Nadu, India<br>
+                PH: +91-462-4001400, 9159333359<br>
+                Email: info@itechacademy.in
+            </p>
+        </div>
+
+        <div class="footer-item">
+            <h1>Certification</h1>
+            <p>
+                • CEH<br>
+                • RHCE<br>
+                • CCNA Security<br>
+                • CCNP R&S<br>
+                • MCSA 2016<br>
+                • MCSE Cloud Platform<br>
+                • CompTIA+<br>
+                • OCPJP Java SE8<br>
+                • OCA/OCP DBA
+            </p>
+        </div>
+
+        <div class="footer-item">
+            <h1>Our Lanes</h1>
+            <p>
+                • Certifications<br>
+                • Inplant Trainings<br>
+                • Consultancy<br>
+                • Academic Projects<br>
+                • Online Trainings<br>
+                • Corporate Trainings<br>
+                • Career Development
+            </p>
+        </div>
+
+        <div class="footer-item">
+            <h1>Alliances</h1>
+            <img src="{{ url_for('static', filename='images/adobe.svg') }}" alt="Adobe">
+            <img src="{{ url_for('static', filename='images/ms.png') }}" alt="Microsoft">
+            <img style="margin-top: 50px;" src="{{ url_for('static', filename='images/citrix.png') }}" alt="Citrix">
+        </div>
+    </div>
+
+    <div class="footer-item copyright">
+        <p>All rights are reserved and Copyrighted under iTech © 2002-2025.</p>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certifications</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/CERTIFICATION.css') }}">
+</head>
+<body>
+  <!-- NAVIGATION -->
+  <header class="header">
+    <div class="logo">
+      <img src="{{ url_for('static', filename='images/img1.png') }}" alt="iTech Logo">
+    </div>
+    <nav class="navbar">
+      <ul>
+        <li><a href="{{ url_for('index') }}">Home</a></li>
+        <li><a href="{{ url_for('aboutus') }}">About Us</a></li>
+        <li><a href="{{ url_for('training') }}">Training</a></li>
+        <li><a href="{{ url_for('certification') }}" class="active">Certification</a></li>
+        <li><a href="{{ url_for('alliances') }}">Alliances</a></li>
+        <li><a href="{{ url_for('career') }}">Career</a></li>
+        <li><a href="{{ url_for('contact') }}">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CERTIFICATION HERO -->
+  <section class="cert-hero">
+    <div class="cert-hero-content">
+      <h1>Certification</h1>
+      <p>
+        Our certification programs help students showcase their expertise to employers  
+        with verifiable, industry-standard credentials.
+      </p>
+    </div>
+  </section>
+
+  <!-- WHY CERTIFICATIONS MATTER -->
+  <section class="cert-intro">
+    <div class="container">
+      <h2>Why Our Certifications Matter</h2>
+      <p>
+        Employers look for proof of real skills, not just theory.  
+        Our certification system ensures every student demonstrates practical  
+        competence before earning the credential.
+      </p>
+
+      <div class="cert-feature-grid">
+        <div class="feature" aria-label="Quality Standards">
+          <svg width="70" height="70" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+            <polyline points="2 17 12 22 22 17"></polyline>
+            <polyline points="2 12 12 17 22 12"></polyline>
+          </svg>
+          <h3>Quality Standards</h3>
+          <p>Each certificate reflects mastery of essential tools and technologies.</p>
+        </div>
+
+        <div class="feature" aria-label="Practical Evaluation">
+          <svg width="70" height="70" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="10 8 16 12 10 16 10 8"></polygon>
+          </svg>
+          <h3>Practical Evaluation</h3>
+          <p>Students complete hands-on tasks and real-world exercises.</p>
+        </div>
+
+        <div class="feature" aria-label="Professional Recognition">
+          <svg width="70" height="70" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L15 8H9L12 2Z"></path>
+            <circle cx="12" cy="14" r="8"></circle>
+            <path d="M12 14v4"></path>
+            <path d="M10 18h4"></path>
+          </svg>
+          <h3>Professional Recognition</h3>
+          <p>Our certification is valued by companies hiring for IT roles.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIGITAL BADGES -->
+  <section class="cert-badges">
+    <div class="container">
+      <h2>Digital Skill Badges</h2>
+      <p>Every student receives a digital badge along with the certificate. These can be added to LinkedIn, job portals, and resumes.</p>
+
+      <div class="badge-grid">
+
+        <div class="badge-item">
+          <svg width="100" height="100" viewBox="0 0 24 24" fill="#306998">
+            <path d="M12 2C7.58 2 4 5.58 4 10v4h8v-2H8v-2c0-1.1.9-2 2-2h4v4h-2v2h4c2.21 0 4-1.79 4-4v-4c0-4.42-3.58-8-8-8z"/>
+            <circle cx="12" cy="12" r="3" fill="#FFD43B"/>
+          </svg>
+          <h4>Programming Languages</h4>
+        </div>
+
+        <div class="badge-item">
+          <svg width="100" height="100" viewBox="0 0 24 24" fill="#61DAFB">
+            <circle cx="12" cy="12" r="10" stroke="#222" stroke-width="2" fill="none"/>
+            <circle cx="12" cy="12" r="4" fill="#222"/>
+            <path d="M2 12a10 10 0 0 1 20 0" stroke="#222" stroke-width="2" fill="none"/>
+          </svg>
+          <h4>Full-Stack Web Development</h4>
+        </div>
+
+        <div class="badge-item">
+          <svg width="100" height="100" viewBox="0 0 24 24" fill="#4CAF50">
+            <rect x="3" y="12" width="4" height="9" fill="#4CAF50"/>
+            <rect x="10" y="8" width="4" height="13" fill="#81C784"/>
+            <rect x="17" y="5" width="4" height="16" fill="#A5D6A7"/>
+          </svg>
+          <h4>Data Analysis</h4>
+        </div>
+
+        <div class="badge-item">
+          <svg width="100" height="100" viewBox="0 0 24 24" fill="#E91E63">
+            <circle cx="12" cy="12" r="10" stroke="#222" stroke-width="2" fill="none"/>
+            <path d="M8 16l8-8" stroke="#E91E63" stroke-width="2"/>
+            <circle cx="12" cy="12" r="2" fill="#E91E63"/>
+          </svg>
+          <h4>Graphic Design Tools</h4>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EVALUATION SECTION -->
+  <section class="evaluation-section">
+    <div class="container">
+      <h2>How We Evaluate Students</h2>
+      <p>Certifications are awarded only after successful performance in analytical, practical, and scenario-based tasks.</p>
+
+      <div class="eval-grid">
+        <div class="eval-box">
+          <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2">
+            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+            <path d="M16 3h-8a2 2 0 0 0-2 2v2h12V5a2 2 0 0 0-2-2z"></path>
+            <line x1="8" y1="13" x2="16" y2="13"></line>
+            <line x1="8" y1="17" x2="16" y2="17"></line>
+          </svg>
+          <h3>Hands-on Assignments</h3>
+          <p>Students complete project-oriented tasks to show real-world problem solving.</p>
+        </div>
+
+        <div class="eval-box">
+          <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+          <h3>Live Practical Test</h3>
+          <p>Instructors evaluate skill execution in a timed, monitored session.</p>
+        </div>
+
+        <div class="eval-box">
+          <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2">
+            <path d="M16 18l6-6-6-6"></path>
+            <path d="M8 6l-6 6 6 6"></path>
+          </svg>
+          <h3>Code & Work Review</h3>
+          <p>Submitted work is reviewed for accuracy, creativity, and industry standards.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVAILABLE CERTIFICATIONS -->
+  <section class="cert-types">
+    <div class="container">
+      <h2>Our Available Certifications</h2>
+      <p>Choose from a wide range of globally recognized certifications to validate your skills and boost your career.</p>
+      <div class="type-grid">
+        <div class="type-card"><h3>Certified Ethical Hacker (CEH)</h3></div>
+        <div class="type-card"><h3>Red Hat Certified Engineer (RHCE)</h3></div>
+        <div class="type-card"><h3>CCNA Security</h3></div>
+        <div class="type-card"><h3>CCNP Routing & Switching</h3></div>
+        <div class="type-card"><h3>MCSA Windows Server 2016</h3></div>
+        <div class="type-card"><h3>MCSE Cloud Platform</h3></div>
+        <div class="type-card"><h3>CompTIA Certifications (Various)</h3></div>
+        <div class="type-card"><h3>OCPJP Java SE 8</h3></div>
+        <div class="type-card"><h3>OCA / OCP 12c DBA (Oracle DBA)</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="join-now">
+    <div class="container">
+      <h2>Earn Your Certificate Today</h2>
+      <p>Enhance your resume with a recognized IT certification and stand out in placements.</p>
+      <a href="{{ url_for('training') }}" class="join-btn">View Courses</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+
+      <div class="footer-item">
+        <h1>iTech Academy</h1>
+        <p>
+          #28, 2nd Floor Nisa Complex,<br>
+          Tiruchedur Road, Murugankuruchi, Palai<br>
+          Opp: City Union Bank, Tirunelveli – 627002<br>
+          Tamil Nadu, India<br>
+          PH: +91-462-4001400, 9159333359<br>
+          Email: info@itechacademy.in
+        </p>
+      </div>
+
+      <div class="footer-item">
+        <h1>Certification</h1>
+        <p>
+          • CEH<br>
+          • RHCE<br>
+          • CCNA Security<br>
+          • CCNP R&S<br>
+          • MCSA 2016<br>
+          • MCSE Cloud Platform<br>
+          • CompTIA+<br>
+          • OCPJP Java SE8<br>
+          • OCA/OCP DBA
+        </p>
+      </div>
+
+      <div class="footer-item">
+        <h1>Our Lanes</h1>
+        <p>
+          • Certifications<br>
+          • Inplant Trainings<br>
+          • Consultancy<br>
+          • Academic Projects<br>
+          • Online Trainings<br>
+          • Corporate Trainings<br>
+          • Career Development
+        </p>
+      </div>
+
+      <div class="footer-item">
+        <h1>Alliances</h1>
+        <img src="{{ url_for('static', filename='images/adobe.svg') }}" alt="Adobe">
+        <img src="{{ url_for('static', filename='images/ms.png') }}" alt="Microsoft">
+        <img src="{{ url_for('static', filename='images/citrix.png') }}" alt="Citrix">
+      </div>
+
+    </div>
+
+    <div class="footer-item copyright">
+      <p>All rights reserved © iTech 2002–2025.</p>
+    </div>
+  </footer>
+
+  <!-- INLINE SCRIPT -->
+  <script>
+    const sections = document.querySelectorAll("section");
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add("visible");
+        }
+      });
+    }, { threshold: 0.2 });
+
+    sections.forEach(sec => observer.observe(sec));
+  </script>
+
+</body>
+</html>
